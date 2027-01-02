@@ -146,9 +146,7 @@ http://192.168.1.10:2333/bridge
 | 名称 | 猫源地址 |
 | --- | --- |
 | 牛源 | `https://9280.kstore.vip/cat/index.js.md5` |
-| 豆源 | `https://<用户名>:<密码>@catpaw.douer.me/index.js.md5` |
-
-> **提示：** 请使用豆源作者提供的完整地址，示例中的 `<用户名>` 和 `<密码>` 由豆源提供。请勿填入 MorePlay 管理账号。
+| 豆源 | `https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5` |
 
 如果站源需要网盘账号、Cookie 或其他参数，进入**该站源自己的设置页面**填写。不同猫源的配置分别保存，无需在每个模块重复登录。
 
